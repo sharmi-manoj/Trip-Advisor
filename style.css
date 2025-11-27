@@ -35,7 +35,7 @@ body{
 .logo-gradient{
  
     background: linear-gradient(to top, #05eb9a 0%, #c528ad 100%);
-     -webkit-background-clip: text;
+    -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -387,10 +387,6 @@ body{
 
 }
 
-.footer__heading{
-    
-}
-
 .footer__column a {
     text-decoration: none;
     color: gray;
@@ -428,7 +424,7 @@ body{
    
 }
 .footer__column a:hover {
-    color: black;          /* change text color on hover */
+    color: black;         
     text-decoration:none; 
     transition: 0.3s;
 }
@@ -458,6 +454,7 @@ body{
     .navbar{
         flex-direction:column; 
         align-items:flex-start;
+        overflow: hidden;
     }
 
     .search-box{
@@ -508,4 +505,10 @@ body{
     .card{
         flex:100%
     }
-}
+      body {
+    overflow-x: hidden;
+  }
+
+    }
+
+
